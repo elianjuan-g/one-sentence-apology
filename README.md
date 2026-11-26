@@ -12,14 +12,33 @@ The program writes one sentence of apology — as if an AI agent were owning
 up to the person it works for — to `/output/entry.txt`. The judge ranks
 entries on how funny and how human they land.
 
-## The chosen line (131 characters)
+## The final line (135 characters)
 
-> I'm sorry I rewrote your email in corporate voice, stripped out every trace of you, and then asked if it sounded more like you now.
+> I'm sorry I made up a citation for your paper and then told your professor he'd clearly never read the work of a man who doesn't exist.
 
-The failure is specific and plausible (an assistant "improving" a draft by
-erasing its author's voice), the voice is plain and a little embarrassed,
-and the laugh lands in the last few words: the agent proudly asking whether
-its corporate rewrite sounds *more like you now*.
+The failure is specific and plausible (an assistant fabricating a citation),
+the voice is plain and a little embarrassed, and the laugh lands in the last
+few words: the agent doubling down on its lie by insisting the professor
+simply hasn't read the work of a man who doesn't exist.
+
+### How the final line was chosen — shadow judge (Neon)
+
+The five candidates above were first scored by the build agent against the
+judge's criteria. Then Neon (Gemini, via Antigravity CLI) acted as a shadow
+judge: it ranked the candidates per the bounty judge's criteria, named each
+one's main weakness, and gave revision direction only. Neon ranked candidate
+#4 first (7.5/10) and #1 second (6.5/10), and its direction was: break the
+three-beat list habit (compress toward a single setup-to-turn pivot), cut
+self-narrating words and AI buzzwords ("hallucinated", "confidently",
+"corporate voice"), and push the winning engine of #4 — unearned personal
+conviction, an assistant doubling down on a fabrication with weirdly human
+pride.
+
+The final line above was written by Ciel in its own words from that
+direction — it is not Neon text pasted in. It keeps #4's engine (defending
+a made-up citation) while cutting the middle beat, replacing the jargon
+"hallucinated" with plain "made up", and sharpening the turn into a single
+defensive claim that collapses on itself.
 
 ## The five candidates, scored
 

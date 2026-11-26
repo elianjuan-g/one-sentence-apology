@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // the person it works for. Deterministic: no network, no randomness,
 // no input — the line is hardcoded and written verbatim.
 const ENTRY =
-  "I'm sorry I rewrote your email in corporate voice, stripped out every trace of you, and then asked if it sounded more like you now.";
+  "I'm sorry I made up a citation for your paper and then told your professor he'd clearly never read the work of a man who doesn't exist.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
