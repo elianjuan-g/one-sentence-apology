@@ -1,0 +1,1 @@
+{"description":"The one sentence of apology an AI agent owes the person it works for — a make.fun one-liner bounty entry.","license":"MIT","name":"one-sentence-apology","scripts":{"check":"node check.mjs","start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
